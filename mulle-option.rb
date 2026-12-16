@@ -1,9 +1,9 @@
 class MulleOption < Formula
 desc "🔘 A multi-select option picker with bitmask output"
 homepage "https://github.com/mulle-sde/mulle-option"
-url "https://github.com/mulle-sde/mulle-option/archive/0.1.1.tar.gz"
-sha256 "a6cca6112d5829281d85a2f34facc46dd5ce4d1a02e1dc3aa811fb91d82ac521"
-# version "0.1.1"
+url "https://github.com/mulle-sde/mulle-option/archive/0.1.2.tar.gz"
+sha256 "d64e7a713724ce790eade6613901657a56aade494de7b9a8a537b01b3db3cfde"
+# version "0.1.2"
 
 depends_on "mulle-kybernetik/software/mulle-bashfunctions"
 depends_on "mulle-kybernetik/software/mulle-make" => :build
