@@ -2,7 +2,7 @@ class MulleTodo < Formula
 desc "📋 A Todo list manager for shell environment"
 homepage "https://github.com/mulle-sde/mulle-todo"
 url "https://github.com/mulle-sde/mulle-todo/archive/0.2.6.tar.gz"
-sha256 "c7afbac485850a8b5dc29dd39ead74184e97ecd1a82f754aa24d254bad8eebe8"
+sha256 "ac0446d90aefc2a4bf377ac7854d10d06b6de0acc3198347e6b3bb367054774f"
 # version "0.2.6"
 
 depends_on "mulle-kybernetik/software/mulle-bashfunctions"
