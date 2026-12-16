@@ -2,7 +2,7 @@ class MulleMonitor < Formula
 desc "🕵🏻‍ Extensible filesystem observation with callbacks"
 homepage "https://github.com/mulle-sde/mulle-monitor"
 url "https://github.com/mulle-sde/mulle-monitor/archive/1.1.2.tar.gz"
-sha256 "d356c6204ed7d0dd41af3c074e4e8e2ae7d79ad2dd57d6bb46ec2cfa7e288076"
+sha256 "f916e9e967e08c9c35b1ef18eee9ca9454871ba0899979fff89b6596d9f6696c"
 # version "1.1.2"
 
 depends_on "mulle-kybernetik/software/mulle-match"
