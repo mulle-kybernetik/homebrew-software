@@ -2,7 +2,7 @@ class MulleCraft < Formula
 desc "🚬 Build projects using mulle-make and mulle-sourcetree"
 homepage "https://github.com/mulle-sde/mulle-craft"
 url "https://github.com/mulle-sde/mulle-craft/archive/4.3.0.tar.gz"
-sha256 "fdda1843ff5bcf8074e20c4f0062fb700ff27b2b61392b1bd562e5d6485583b9"
+sha256 "3eed12f2de17dc4c67b345160ed590bba5e9ae50a32917f37e7b2633064f3dc9"
 # version "4.3.0"
 
 depends_on "mulle-kybernetik/software/mulle-sourcetree"
