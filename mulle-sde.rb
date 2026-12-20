@@ -2,7 +2,7 @@ class MulleSde < Formula
 desc "💠 Cross-platform IDE for the command-line"
 homepage "https://github.com/mulle-sde/mulle-sde"
 url "https://github.com/mulle-sde/mulle-sde/archive/3.10.1.tar.gz"
-sha256 "d9a1977e4463b4bcbd66500f2b799089c71630d4b36c77494f769f6889e70323"
+sha256 "be0537e8f55528f182baba931f23ed43ee8e4d6bea9da8e738e9983697e60e78"
 # version "3.10.1"
 
 depends_on "mulle-kybernetik/software/mulle-bashfunctions"
