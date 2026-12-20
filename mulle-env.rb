@@ -2,7 +2,7 @@ class MulleEnv < Formula
 desc "🌳 Virtual environment for C and Objective-C"
 homepage "https://github.com/mulle-sde/mulle-env"
 url "https://github.com/mulle-sde/mulle-env/archive/6.3.0.tar.gz"
-sha256 "d3b8a82b35ca63b287212127914bbf0ec3ed41c73f8a2fa0fb57fee2e544ac1a"
+sha256 "c64ee18f703eb76edcfbf90875418e6010de5f155c25483518ffe92aa9e34133"
 # version "6.3.0"
 
 depends_on "mulle-kybernetik/software/mulle-bashfunctions"
