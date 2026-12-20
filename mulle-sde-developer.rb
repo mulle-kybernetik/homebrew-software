@@ -2,7 +2,7 @@ class MulleSdeDeveloper < Formula
 desc "🎓 mulle-sde installer + various extensions for mulle-sde"
 homepage "https://github.com/mulle-sde/mulle-sde-developer"
 url "https://github.com/mulle-sde/mulle-sde-developer/archive/0.32.0.tar.gz"
-sha256 "45f5eb43cc0911c0c2b147160cfcd46a2721f8e5cd3102ba82b6275e87e5f024"
+sha256 "4ce6f8f0926f7b56f9e346de56d3d8802dbc06e8d0bdf9b82340a272a612c2aa"
 # version "0.32.0"
 
 depends_on "mulle-kybernetik/software/mulle-sde"
